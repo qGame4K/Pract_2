@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Ноутбук ASUS ZenBook",
+        "price": 85000
+    },
+    {
+        "id": 2,
+        "name": "Смартфон Samsung Galaxy S23",
+        "price": 65000
+    },
+    {
+        "id": 3,
+        "name": "Беспроводные наушники Sony WH-1000XM4",
+        "price": 25000
+    },
+    {
+        "id": 4,
+        "name": "Монитор LG UltraWide 29\"",
+        "price": 22000
+    },
+    {
+        "id": 5,
+        "name": "Механическая клавиатура Keychron K2",
+        "price": 7500
+    },
+    {
+        "id": 6,
+        "name": "Планшет iPad",
+        "price": 45000
+    }
+]
